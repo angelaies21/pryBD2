@@ -103,7 +103,7 @@
             // 
             this.lblSaludo.BackColor = System.Drawing.Color.Linen;
             this.lblSaludo.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.lblSaludo.Location = new System.Drawing.Point(13, 186);
+            this.lblSaludo.Location = new System.Drawing.Point(20, 186);
             this.lblSaludo.Name = "lblSaludo";
             this.lblSaludo.Size = new System.Drawing.Size(248, 49);
             this.lblSaludo.TabIndex = 7;
